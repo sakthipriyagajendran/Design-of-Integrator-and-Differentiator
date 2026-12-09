@@ -68,6 +68,9 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 **PRACTICAL GRAPH**
 <img width="1089" height="1529" alt="image" src="https://github.com/user-attachments/assets/944f9cf0-e11b-4bb1-8507-70c539b4d486" />
 
+**SIMULATED OUTPUT**
+<img width="1917" height="866" alt="Screenshot 2026-10-29 124619" src="https://github.com/user-attachments/assets/15e3cea2-5f3b-4784-bedc-c9f41f54ef45" />
+
 ### DIFFERENTIATOR CIRCUIT DIAGRAM
 
 <img width="673" height="356" alt="image" src="https://github.com/user-attachments/assets/677abdb4-c856-4d60-a6cf-d48b23a6e4a3" />
