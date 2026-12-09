@@ -48,6 +48,8 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 
 <img width="940" height="478" alt="image" src="https://github.com/user-attachments/assets/9b266103-e1da-4f93-b7a5-916e523fd14b" />
 
+<img width="1075" height="658" alt="image" src="https://github.com/user-attachments/assets/4ac973c2-1fdf-4af2-9170-d48a68cfc552" />
+
 ### TABULATION:
 
 | Wave Type   | Input Amplitude (V) | Input Time Period (ms) | Input Frequency (Hz) | Output Amplitude (V) | Output Time Period (ms) | Output Frequency (Hz) |
@@ -55,6 +57,7 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 | Sine Wave   |                     |                         |                      |                      |                          |                       |
 | Square Wave |                     |                         |                      |                      |                          |                       |
 
+<img width="933" height="447" alt="image" src="https://github.com/user-attachments/assets/7e5db267-685c-419a-99c7-dc21a44ddb63" />
 
 ### MODEL GRAPH
 
@@ -62,9 +65,14 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 
 <img width="940" height="558" alt="image" src="https://github.com/user-attachments/assets/c061b815-c3f3-4d69-874d-a539c1bdf779" />
 
+**PRACTICAL GRAPH**
+<img width="1089" height="1529" alt="image" src="https://github.com/user-attachments/assets/944f9cf0-e11b-4bb1-8507-70c539b4d486" />
+
 ### DIFFERENTIATOR CIRCUIT DIAGRAM
 
 <img width="673" height="356" alt="image" src="https://github.com/user-attachments/assets/677abdb4-c856-4d60-a6cf-d48b23a6e4a3" />
+
+<img width="1058" height="565" alt="image" src="https://github.com/user-attachments/assets/fe6f7453-8d14-4388-a0e4-13dcd6705bab" />
 
 ### TABULATION:
 
@@ -72,9 +80,14 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 |-------------|---------------------|-------------------------|----------------------|----------------------|--------------------------|-----------------------|
 | Sine Wave   |                     |                         |                      |                      |                          |                       |
 | Square Wave |                     |                         |                      |                      |                          |                       |
+<img width="933" height="481" alt="image" src="https://github.com/user-attachments/assets/3224a651-e577-4da1-8f3e-0a856fe766b1" />
+
 
 ### MODEL GRAPH
 <img width="940" height="1080" alt="image" src="https://github.com/user-attachments/assets/079984a9-bc54-4b2a-b4ee-e15aaf81e312" />
+
+**PRACTICAL GRAPH**
+<img width="947" height="1329" alt="image" src="https://github.com/user-attachments/assets/97e84b51-d04b-407e-91ff-233cfbeda76e" />
 
 ### PROCEDURE
 1.	Connections are given as per the circuit diagram
