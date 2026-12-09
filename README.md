@@ -93,6 +93,10 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 **PRACTICAL GRAPH**
 <img width="947" height="1329" alt="image" src="https://github.com/user-attachments/assets/97e84b51-d04b-407e-91ff-233cfbeda76e" />
 
+**SIMULATED OUTPUT**
+<img width="1600" height="763" alt="image" src="https://github.com/user-attachments/assets/30ed7a72-5ce9-48d7-89c3-bfc981588e6e" />
+<img width="1600" height="765" alt="image" src="https://github.com/user-attachments/assets/6cbdbe7b-18ee-4d55-a573-31d01fd219e7" />
+
 ### PROCEDURE
 1.	Connections are given as per the circuit diagram
 2. + Vcc and - Vcc supply is given to the power supply terminal of the Op-Amp IC.
