@@ -53,9 +53,9 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 ### TABULATION:
 
 | Wave Type   | Input Amplitude (V) | Input Time Period (ms) | Input Frequency (Hz) | Output Amplitude (V) | Output Time Period (ms) | Output Frequency (Hz) |
-|-------------|---------------------|-------------------------|----------------------|----------------------|--------------------------|-----------------------|
-| Sine Wave   |                     |                         |                      |                      |                          |                       |
-| Square Wave |                     |                         |                      |                      |                          |                       |
+|-------------|---------------------|------------------------|----------------------|----------------------|-------------------------|-----------------------|
+| Sine Wave   |     3V              |       1ms              |      1kHz            |         3.2V         |    1ms                  |     1kHz              |    
+| Square Wave |     3V              |       1ms              |      1kHz            |          3.2V        |    1ms                  |     1kHz              |
 
 <img width="933" height="447" alt="image" src="https://github.com/user-attachments/assets/7e5db267-685c-419a-99c7-dc21a44ddb63" />
 
@@ -81,9 +81,9 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 ### TABULATION:
 
 | Wave Type   | Input Amplitude (V) | Input Time Period (ms) | Input Frequency (Hz) | Output Amplitude (V) | Output Time Period (ms) | Output Frequency (Hz) |
-|-------------|---------------------|-------------------------|----------------------|----------------------|--------------------------|-----------------------|
-| Sine Wave   |                     |                         |                      |                      |                          |                       |
-| Square Wave |                     |                         |                      |                      |                          |                       |
+|-------------|---------------------|------------------------|----------------------|----------------------|-------------------------|-----------------------|
+| Sine Wave   |   3V                |      1ms               |      1kHz            |         15.6V        |        1ms              |     1kHz                    
+| Square Wave |    3V               |      1ms               |       1kHz           |          23.6V       |        1ms              |     1kHz              |
 <img width="933" height="481" alt="image" src="https://github.com/user-attachments/assets/3224a651-e577-4da1-8f3e-0a856fe766b1" />
 
 
