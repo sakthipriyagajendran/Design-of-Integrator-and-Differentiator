@@ -57,8 +57,6 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 | Sine Wave   |     3V              |       1ms              |      1kHz            |         3.2V         |    1ms                  |     1kHz              |    
 | Square Wave |     3V              |       1ms              |      1kHz            |          3.2V        |    1ms                  |     1kHz              |
 
-<img width="933" height="447" alt="image" src="https://github.com/user-attachments/assets/7e5db267-685c-419a-99c7-dc21a44ddb63" />
-
 ### MODEL GRAPH
 
 <img width="644" height="330" alt="image" src="https://github.com/user-attachments/assets/bff30b0a-c276-4bd8-8798-230a3bebd0b4" />
@@ -84,8 +82,6 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 |-------------|---------------------|------------------------|----------------------|----------------------|-------------------------|-----------------------|
 | Sine Wave   |   3V                |      1ms               |      1kHz            |         15.6V        |        1ms              |     1kHz                    
 | Square Wave |    3V               |      1ms               |       1kHz           |          23.6V       |        1ms              |     1kHz              |
-<img width="933" height="481" alt="image" src="https://github.com/user-attachments/assets/3224a651-e577-4da1-8f3e-0a856fe766b1" />
-
 
 ### MODEL GRAPH
 <img width="940" height="1080" alt="image" src="https://github.com/user-attachments/assets/079984a9-bc54-4b2a-b4ee-e15aaf81e312" />
